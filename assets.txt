@@ -1,0 +1,26 @@
+GIM files -- generated with the "regen-gim.sh" script, which requires a properitary Sony tool (GimConv), found in the PSP SDK
+PMF files -- generated with the "psmf.bat" script, which requires a set of proprietary Sony tools, also part of the SDK
+ADX files -- generated with "adxencd", a properitary CRIWARE tool
+
+most images were made in photoshop. UI elements with transparency were converted into indexed using "pnquant".
+images without transparency were mostly converted with photoshop, using either "diffusion" or "pattern" dithering of varying levels.
+for some images, the color palletes of the original PSP assets were extracted and used for conversion.
+some images are put back into the game in full color (32bpp RGBA with no palette), if conversion into indexed introduces severe detail loss.
+
+videos were extracted from either PS2, PC, or PSP, and modified accordingly. (cropped, letterboxed, etc. all with ffmpeg.)
+VGMToolbox was used for demuxing PS2 and PSP videos.
+no redundant re-encoding occurred between demuxing original videos and passing them to Sony's PMF encoder.
+
+bg-e17-en: taken from Himmel Edition. MAP04A edited to say "Hatch" instead of "Lid".
+bg-e17-ru: mostly from the translation by dsp2003. calendar graphics, IT02E, and MAP0* images remade by TimTH for better readability and styling.
+bg-r11-en: taken from Gestalt Edition. calendar graphics re-made to display properly on the psp screen.
+ev-e17-ru: taken from the translation by dsp2003.
+ev-r11-en: EV_CO30* images replaced to have the correct dimensions. originally, the images were 480x410, but the scripts expected them to be 525x450, resulting in improper cropping in the game.
+se-r11: replaced track ADX16.ADX, which is "Fear and Insanity", as the original one had a corrupted instrument. the replacement track was sourced from the CD OST, and crossfading was done in Audacity.
+xmb-n7: replacement game icon and sound, displayed in the XMB. originally made by u/ilubandroid.
+etc-*-*: translated UI elements, for the most part. ALBUM002 and INFO001 were replaced to preserve the logos' aspect ratios. TEX030 was modified to swap X and O buttons. the Russian translation of Ever17 also replaces movie thumbnails and splashscreens.
+nowloading: translated "NOW LOADING..." text. the russian variant was salvaged from R11 Team's Load menu translation
+
+movie-e17-en: subbed original opening and ending, taken from the PC release by Hirameki.
+movie-r11-en: subbed original opening and ending, modified transfer FMVs from TLWiki patch. mov04 replaced as the original one had no sound (i forgot where i took the replacement from).
+movie-e17-ru: subbed openings and endings by TimTH. "op01" was obtained from PS2 to avoid quality loss, the rest is from PSP.
